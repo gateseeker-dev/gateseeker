@@ -100,7 +100,8 @@
     "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html": "2026-11-26T08:26:41.316Z",
     "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": "2026-11-26T21:37:36.507Z",
     "https://snyk.io/blog/evo-dependency-firewall-open-preview": "2026-12-02T02:43:29.978Z",
-    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-02T02:43:29.978Z"
+    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-02T02:43:29.978Z",
+    "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems": "2026-12-03T07:32:26.047Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -203,6 +204,7 @@
     "968e3741670224a0": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
     "a20376a54e5bca67": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
     "28be1cc4c4addf2a": "https://snyk.io/blog/evo-dependency-firewall-open-preview",
-    "14e7efdec9c7f3ae": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    "14e7efdec9c7f3ae": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "ec23c6ff7a6a2b37": "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems"
   }
 }
