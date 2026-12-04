@@ -97,7 +97,14 @@
     "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised": "2026-11-18T07:34:57.326Z",
     "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes": "2026-11-18T07:34:57.326Z",
     "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html": "2026-11-25T08:41:50.973Z",
-    "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html": "2026-11-26T08:26:41.316Z"
+    "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html": "2026-11-26T08:26:41.316Z",
+    "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": "2026-11-26T21:37:36.507Z",
+    "https://snyk.io/blog/evo-dependency-firewall-open-preview": "2026-12-02T02:43:29.978Z",
+    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-02T02:43:29.978Z",
+    "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems": "2026-12-03T07:32:26.047Z",
+    "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-04T07:58:41.667Z",
+    "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": "2026-12-04T07:58:41.667Z",
+    "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": "2026-12-04T20:54:55.693Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -197,6 +204,13 @@
     "50cd490ebde473eb": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
     "2265ee1e02be8cfa": "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes",
     "adf91e8ab1469625": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "968e3741670224a0": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html"
+    "968e3741670224a0": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+    "a20376a54e5bca67": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+    "28be1cc4c4addf2a": "https://snyk.io/blog/evo-dependency-firewall-open-preview",
+    "14e7efdec9c7f3ae": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "ec23c6ff7a6a2b37": "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems",
+    "2e923b90594454e9": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "ec852b923a2d960b": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "cb3447557d3d3ff3": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
   }
 }
