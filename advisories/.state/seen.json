@@ -103,7 +103,8 @@
     "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": "2026-12-02T02:43:29.978Z",
     "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems": "2026-12-03T07:32:26.047Z",
     "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": "2026-12-04T07:58:41.667Z",
-    "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": "2026-12-04T07:58:41.667Z"
+    "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": "2026-12-04T07:58:41.667Z",
+    "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": "2026-12-04T20:54:55.693Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -209,6 +210,7 @@
     "14e7efdec9c7f3ae": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
     "ec23c6ff7a6a2b37": "https://www.reversinglabs.com/blog/rubygems-is-no-longer-sitting-out-the-2026-almanac-of-malicious-gems",
     "2e923b90594454e9": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-    "ec852b923a2d960b": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    "ec852b923a2d960b": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "cb3447557d3d3ff3": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
   }
 }
