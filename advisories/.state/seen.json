@@ -109,7 +109,8 @@
     "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised": "2026-12-10T22:53:58.296Z",
     "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": "2026-12-10T22:53:58.296Z",
     "https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules": "2026-12-11T15:13:42.782Z",
-    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": "2026-12-11T15:13:42.782Z"
+    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": "2026-12-11T15:13:42.782Z",
+    "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": "2026-12-14T14:15:55.570Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -221,6 +222,7 @@
     "97ec4247f3af9b01": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
     "deb0161adbb8602b": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
     "06e62699043e2cd1": "https://www.stepsecurity.io/blog/secure-registry-now-supports-the-terraform-registry-protect-your-infrastructure-from-compromised-providers-and-modules",
-    "1038a170abbb21ed": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    "1038a170abbb21ed": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "bdb5b1422989959c": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
   }
 }
