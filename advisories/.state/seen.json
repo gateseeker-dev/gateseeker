@@ -113,7 +113,8 @@
     "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": "2026-12-14T14:15:55.570Z",
     "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": "2026-12-15T13:59:36.148Z",
     "https://www.stepsecurity.io/blog/bex-co-bex-compromise": "2026-12-16T08:38:04.362Z",
-    "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": "2026-12-16T08:38:04.362Z"
+    "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": "2026-12-16T08:38:04.362Z",
+    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16T21:07:57.606Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -229,6 +230,7 @@
     "bdb5b1422989959c": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "4e94cb6d3704bdef": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
     "7343e17f1cd79ddc": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
-    "1981886cba9d1964": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    "1981886cba9d1964": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "5a1c872150070952": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
   }
 }
