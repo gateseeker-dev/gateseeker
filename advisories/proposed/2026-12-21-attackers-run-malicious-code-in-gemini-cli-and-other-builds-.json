@@ -1,0 +1,39 @@
+{
+  "id": "GSK-ADV-2026-0042",
+  "status": "proposed",
+  "type": "other",
+  "severity": "HIGH",
+  "ecosystem": "other",
+  "packages": [
+    {
+      "name": "UNKNOWN/fill-in",
+      "affected": {}
+    }
+  ],
+  "window": {
+    "start": "2026-12-21T12:21:36.000Z",
+    "end": null
+  },
+  "indicators": [],
+  "summary": "TODO: one line written by the reviewer after reading the source.",
+  "remediation": "TODO: concrete action written by the reviewer.",
+  "sources": [
+    {
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "publisher": "The Hacker News",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "published_at": "2026-12-21"
+    }
+  ],
+  "review": {
+    "proposed_by": "collector",
+    "proposed_at": "2026-12-21T15:31:17.092Z",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "upstream": {
+    "osv": null,
+    "ghsa": null
+  }
+}

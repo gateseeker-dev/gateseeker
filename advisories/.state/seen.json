@@ -116,7 +116,8 @@
     "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": "2026-12-16T08:38:04.362Z",
     "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16T21:07:57.606Z",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": "2026-12-17T22:09:53.353Z",
-    "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": "2026-12-18T22:03:15.939Z"
+    "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": "2026-12-18T22:03:15.939Z",
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21T15:31:17.092Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -235,6 +236,7 @@
     "1981886cba9d1964": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
     "5a1c872150070952": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "27d1b8af48457e22": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "c03937aa03c9d28e": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    "c03937aa03c9d28e": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "40bf3bb7af523294": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
   }
 }
