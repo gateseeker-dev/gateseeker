@@ -117,7 +117,9 @@
     "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": "2026-12-16T21:07:57.606Z",
     "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": "2026-12-17T22:09:53.353Z",
     "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": "2026-12-18T22:03:15.939Z",
-    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21T15:31:17.092Z"
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21T15:31:17.092Z",
+    "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer": "2026-12-22T14:10:05.636Z",
+    "https://www.aikido.dev/blog/pymilvus-compromised": "2026-12-22T14:10:05.636Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -237,6 +239,8 @@
     "5a1c872150070952": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "27d1b8af48457e22": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "c03937aa03c9d28e": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "40bf3bb7af523294": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    "40bf3bb7af523294": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "27604ab26ca8f4c0": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+    "840a56a1e92334fa": "https://www.aikido.dev/blog/pymilvus-compromised"
   }
 }
