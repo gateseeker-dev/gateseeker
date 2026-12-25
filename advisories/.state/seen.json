@@ -120,7 +120,8 @@
     "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": "2026-12-21T15:31:17.092Z",
     "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer": "2026-12-22T14:10:05.636Z",
     "https://www.aikido.dev/blog/pymilvus-compromised": "2026-12-22T14:10:05.636Z",
-    "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack": "2026-12-24T22:59:18.715Z"
+    "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack": "2026-12-24T22:59:18.715Z",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": "2026-12-25T13:55:02.448Z"
   },
   "titles": {
     "ea48cb3956a9b65a": "https://www.stepsecurity.io/blog/litellm-1-107-0-compromised-pypi-backdoored-wheels-credential-stealer",
@@ -243,6 +244,7 @@
     "40bf3bb7af523294": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "27604ab26ca8f4c0": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
     "840a56a1e92334fa": "https://www.aikido.dev/blog/pymilvus-compromised",
-    "7cc0b4f30ad91282": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+    "7cc0b4f30ad91282": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+    "6e2eb22b01b177f1": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   }
 }
